@@ -12,12 +12,10 @@ https://www.youtube.com/watch?v=Gt0LBUagEDI&list=PLWViRpE5zh3qir8Djy4ct2ygdNbLBR
 
 
 অন্যান্য পর্বগুলো দেখুন এখানে 
-
-[go](http://stackoverflow.com){:target="_blank" rel="noopener"}   
-🔶১ম: পর্ব: [এখানে](https://youtu.be/Zl7KBgPOtio){:target="_blank"} https://youtu.be/Zl7KBgPOtio  
-🔶২য় পর্ব: https://youtu.be/r6BgY1qJ1NU  
-🔶৩য় পর্ব: https://youtu.be/tVke8JzrvhA  
-🔶৪র্থ পর্ব: https://youtu.be/Gt0LBUagEDI  
+🔶১ম: পর্ব: [এখানে](https://youtu.be/Zl7KBgPOtio) 
+🔶২য় পর্ব: [এখানে](https://youtu.be/r6BgY1qJ1NU) 
+🔶৩য় পর্ব: [এখানে](https://youtu.be/tVke8JzrvhA)
+🔶৪র্থ পর্ব: [এখানে](https://youtu.be/Gt0LBUagEDI)
 
 🔹প্রজেক্ট ফাইলগুলো পাবেন এখানে    
 http://bit.ly/psd-to-html-b4  
